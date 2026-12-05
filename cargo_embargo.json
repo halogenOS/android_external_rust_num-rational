@@ -1,0 +1,17 @@
+{
+  "features": [
+    "num-bigint",
+    "std"
+  ],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "package": {
+    "num-rational": {
+      "device_supported": false,
+      "host_first_multilib": true,
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  }
+}
